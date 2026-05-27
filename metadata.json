@@ -1,0 +1,6 @@
+{
+  "name": "ESG Ingestion & Review Platform",
+  "description": "A robust full-stack enterprise sustainability data ingestion, normalization, and review workflow platform supporting raw data lineage, validation tracking, and audit-safe locking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
